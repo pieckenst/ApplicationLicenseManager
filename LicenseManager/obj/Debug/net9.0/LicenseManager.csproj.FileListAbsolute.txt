@@ -1,0 +1,12 @@
+G:\code\LicenseManager\LicenseManager\bin\Debug\net9.0\LicenseManager.deps.json
+G:\code\LicenseManager\LicenseManager\bin\Debug\net9.0\LicenseManager.dll
+G:\code\LicenseManager\LicenseManager\bin\Debug\net9.0\LicenseManager.pdb
+G:\code\LicenseManager\LicenseManager\obj\Debug\net9.0\LicenseManager.csproj.AssemblyReference.cache
+G:\code\LicenseManager\LicenseManager\obj\Debug\net9.0\LicenseManager.GeneratedMSBuildEditorConfig.editorconfig
+G:\code\LicenseManager\LicenseManager\obj\Debug\net9.0\LicenseManager.AssemblyInfoInputs.cache
+G:\code\LicenseManager\LicenseManager\obj\Debug\net9.0\LicenseManager.AssemblyInfo.cs
+G:\code\LicenseManager\LicenseManager\obj\Debug\net9.0\LicenseManager.csproj.CoreCompileInputs.cache
+G:\code\LicenseManager\LicenseManager\obj\Debug\net9.0\LicenseManager.dll
+G:\code\LicenseManager\LicenseManager\obj\Debug\net9.0\refint\LicenseManager.dll
+G:\code\LicenseManager\LicenseManager\obj\Debug\net9.0\LicenseManager.pdb
+G:\code\LicenseManager\LicenseManager\obj\Debug\net9.0\ref\LicenseManager.dll
